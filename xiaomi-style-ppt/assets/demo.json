@@ -1,0 +1,13 @@
+{
+  "title": "等一盏灯亮起来",
+  "demo": true,
+  "ratio": "16:9",
+  "slides": [
+    {"kind":"opening","title":"等一盏灯亮起来","notes":"你最后一次走到家门口，摸黑找了多久的开关？"},
+    {"kind":"statement","title":"那天，我双手提着菜。","notes":"钥匙已经插进锁孔，走廊里却还是黑的。停一拍。"},
+    {"kind":"compare","title":"从开门到亮灯","items":[["改造前","3.2 秒"],["改造后","0.8 秒"]],"scope":"同一走廊、同一灯具，各测 30 次，取中位数","source":"虚构实验 A · 演示数据","notes":"只换了感应器。先看左侧，再看右侧。"},
+    {"kind":"metric","title":"开门后，灯亮了","value":"0.8","unit":"秒","scope":"改造后 30 次测量的中位数","source":"虚构实验 A · 演示数据","notes":"报出时间，停一下。下一页才解释这点时间给了谁。"},
+    {"kind":"statement","tone":"light","title":"手里的菜，不用放下了。","notes":"回到开门那个动作。"},
+    {"kind":"closing","tone":"light","title":"这盏灯，留给晚归的人。","notes":"回到第一幕，收住，不再追加参数。"}
+  ]
+}

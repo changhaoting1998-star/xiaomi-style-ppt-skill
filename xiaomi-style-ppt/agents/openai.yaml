@@ -1,0 +1,4 @@
+interface:
+  display_name: "小米风格PPT skill"
+  short_description: "把讲稿、数据和旧页改成有演讲节奏的小米发布会风格演示文稿"
+  default_prompt: "使用 $xiaomi-style-ppt 把我的素材改成适合现场演讲的发布会 PPT，并检查版式和数据口径。"
